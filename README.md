@@ -26,8 +26,7 @@ Atualmente em transição de carreira para a área de tecnologia, dedicando-me d
 
 ## 📚 Formação e estudos
 
--   🎓 **Análise e Desenvolvimento de Sistemas** (cursando)
--   💻 **Bootcamp .NET Fundamentals** - Digital Innovation One
+-   🎓 **Engenharia de Software** (cursando)
 -   🔧 **JavaScript Essencial** - Curso em Vídeo
 -   📱 **HTML5 e CSS3** - Rocketseat
 -   🐍 **Python 3** - Curso em Vídeo (em andamento)
