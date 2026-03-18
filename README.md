@@ -19,6 +19,7 @@ Atualmente em transição de carreira para a área de tecnologia, dedicando-me d
 </p>
 
 📧 **E-mail para contato:** dev.emmanuel018@gmail.com
+
 💼 **Aberto a oportunidades:** Estágio | Trainee | Júnior
 
 ---
